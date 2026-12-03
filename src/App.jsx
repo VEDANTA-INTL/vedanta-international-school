@@ -18,7 +18,7 @@ function App() {
       <header className="site-header">
         <a href="#home" className="brand">
           <img
-            src="/vedanta-logo.jpeg"
+            src="/vedanta-international-school/vedanta-logo.jpeg"
             alt="Vedanta International School Logo"
             className="school-logo"
           />
